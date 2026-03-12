@@ -8,7 +8,7 @@
 
 int main(int argc, char *argv[])
 {
-    if (argc < 3){
+    if (argc < 3 || !argv){
         return 84;
     }
     if (argc == 3) {

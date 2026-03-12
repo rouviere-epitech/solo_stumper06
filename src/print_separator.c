@@ -8,6 +8,8 @@
 
 int print_separator(int argc, char *argv[], int i)
 {
+    if (!argv)
+        return 84;
     if (!argv[i + 3])
         return 0;
     if (i < argc - 4) {

@@ -8,6 +8,8 @@
 
 int print_args(int argc, char *argv[])
 {
+    if (!argv)
+        return 84;
     for (int i = 1; argv[i + 2]; i++) {
         if (my_putstr(argv[i]))
             return 84;
