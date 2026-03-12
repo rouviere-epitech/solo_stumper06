@@ -1,8 +1,8 @@
 /*
 ** EPITECH PROJECT, 2026
-** main
+** print_args
 ** File description:
-** just a main to test
+** print all the args separated by separator
 */
 #include "my.h"
 

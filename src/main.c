@@ -2,7 +2,7 @@
 ** EPITECH PROJECT, 2026
 ** main
 ** File description:
-** just a main to test
+** main function of arg_joiner
 */
 #include "my.h"
 

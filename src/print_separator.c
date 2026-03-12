@@ -1,8 +1,8 @@
 /*
 ** EPITECH PROJECT, 2026
-** main
+** print_separator
 ** File description:
-** just a main to test
+** print separator according to indice
 */
 #include "my.h"
 
